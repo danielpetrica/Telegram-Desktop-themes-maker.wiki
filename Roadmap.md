@@ -1,0 +1,11 @@
+- [x] Get theme creation & downloading working (v0.01)
+- [x] Public Website find it at: [http://thememaker.site/](http://thememaker.site/) 
+- [x] Zip file creation
+- [x] Background (For now just jpg)
+- [ ] Add more collors options Will finish only when all colors have an option.
+- [ ] Add the "send to telegram channel" feature ( will arrive on version 0.25)
+- [ ] Add a Theme preview before download
+- [ ] Create an "expert" mode for editing all fields
+- [ ] Prepare the project for translation
+- [ ] Check the English language
+- [ ] Translate to: Italian; Romanian; and other languages proposed

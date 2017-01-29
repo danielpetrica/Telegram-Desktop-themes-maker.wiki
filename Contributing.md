@@ -1,7 +1,7 @@
 # Contributors informations
 
 ## Hello 
-    Hi dear friend thank you for coming here, as you might guessed I need some help on improving this project. I added this page to make your contribution easier.
+Hi dear friend thank you for coming here, as you might guessed I need some help on improving this project. I added this page to make your contribution easier.
 
 ## How to contribute?  
 This project need different things and his the list of the tasks you can choose to do:

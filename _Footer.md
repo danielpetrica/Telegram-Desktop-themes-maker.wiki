@@ -1,0 +1,3 @@
+- This Project has been Created By [Andrei-Daniel Petrica](https://github.com/danielpetrica)
+- We have a working website at <http://thememaker.site/>
+- Help us to improve it. 
